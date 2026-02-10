@@ -56,8 +56,8 @@ public class Perimeter {
 
 //
 //        13. Perimeter of Rhombus
-//        Take side a
-//        Perimeter = 4 × a
+//           Take side a
+//     Perimeter = 4 × a
         System.out.print("enter side 'a' :");
         int a = in.nextInt();
         double peri = 4* a;

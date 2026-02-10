@@ -49,7 +49,7 @@ public class Volume {
 //        System.out.println("Volume of sphere : " +vol);
 
 
-//        18. Volume of Pyramid
+//            18. Volume of Pyramid
 //            Volume = (1/3) × Base Area × Height
         System.out.print("Lenght :");
         int l = in.nextInt();
